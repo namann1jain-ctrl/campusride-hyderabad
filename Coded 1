@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusRide Hyderabad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CampusRide</h1>
+        <p>Travel Together. Save Together.</p>
+    </header>
+
+    <main>
+        <h2>Plan Your Journey</h2>
+
+        <form>
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Starting Location</label>
+            <input type="text" placeholder="Airport / Gachibowli / Madhapur" required>
+
+            <label>Destination</label>
+            <input type="text" placeholder="College / Hyderabad area" required>
+
+            <label>Travel Date</label>
+            <input type="date" required>
+
+            <label>Travel Time</label>
+            <input type="time" required>
+
+            <label>Available Seats</label>
+            <input type="number" min="1" max="6" required>
+
+            <button type="submit">Post Travel Plan</button>
+        </form>
+    </main>
+
+</body>
+</html>
